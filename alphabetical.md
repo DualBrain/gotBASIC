@@ -17,7 +17,7 @@
 - [AQB](https://github.com/gooofy/aqb): A BASIC compiler and IDE for Amiga computers.
 - [ArduinoBASIC](https://github.com/robinhedwards/ArduinoBASIC): A BASIC interpreter and environment for the Arduino.
 - [atinybasic](https://github.com/trevorjay/atinybasic): A Tiny Basic: An Actually Tiny BASIC for Arduino.
-- [AVL-BASIC](https://github.com/dobleproblema/AVL-BASIC): Native Rust BASIC interpreter with line-numbered programs, immediate mode, and built-in graphics.
+- [AVL-BASIC](https://github.com/dobleproblema/AVL-BASIC): A modern, cross-platform BASIC interpreter that combines classic line-numbered programming and immediate mode with an integrated editor and debugger, matrix operations, sound, and built-in 2D and 3D graphics with dynamic lighting and shadows. Available for Windows, Linux and macOS.
 
 ### B
 
